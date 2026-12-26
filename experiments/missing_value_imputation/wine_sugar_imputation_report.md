@@ -104,7 +104,8 @@ The unpaired ± values (~0.35–0.39) are larger than the 0.067 gap, so the two 
 ### Training dynamics and predictions (draw 0)
 
 <!-- Save the Cell 9 figure to this path, or update the link -->
-![Training curve and predicted vs actual, draw 0](figures/draw0_training_and_predictions.png)
+<img width="1609" height="547" alt="image" src="https://github.com/user-attachments/assets/20bb67ab-2512-416b-99e9-d8612c526b66" />
+
 
 - **Validation loss plateaus at ~0.49 from about epoch 50.** The target was standardized to variance 1, so the network explains roughly **51% of the variance in log sugar** on unseen wines.
 - **Training loss keeps falling to ~0.40** while validation stays flat. That's mild overfitting. Early stopping kept the weights from epoch 124, but nothing after about epoch 60 meaningfully improved validation loss.
